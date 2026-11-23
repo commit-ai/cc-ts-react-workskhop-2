@@ -135,7 +135,7 @@ Create this file at the repo root. It catalogs every plugin.
 
 ```json
 {
-  "$schema": "https://cdn.jsdelivr.net/npm/@anthropic-ai/claude-code@latest/resources/marketplace-schema.json",
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
   "name": "<kebab-case-marketplace-name>",
   "description": "<one sentence about what this marketplace offers>",
   "owner": {
